@@ -22,15 +22,15 @@
 
 > **Menu principal do editor**
 
-![Menu](https://github.com/olverjscode/objtEdit/raw/main/preview/menu.png)
+![Menu](https://github.com/olverjs/objtEdit/raw/main/preview/menu.png)
 
 > **HUD de edição em tempo real**
 
-![HUD](https://github.com/olverjscode/objtEdit/raw/main/preview/hud.png)
+![HUD](https://github.com/olverjs/objtEdit/raw/main/preview/hud.png)
 
 > **Menu de escolha do nome do projeto**
 
-![Save](https://github.com/olverjscode/objtEdit/raw/main/preview/save.png)
+![Save](https://github.com/olverjs/objtEdit/raw/main/preview/save.png)
 
 ---
 
@@ -135,7 +135,7 @@ Após salvar, o arquivo `scriptfiles/saveObjtEdit.txt` é gerado com o código p
 ```pawn
 // ============================================================
 //   ObjtEdit  |  Objeto Editor  -  BY @olverjs
-//   https://github.com/olverjscode
+//   https://github.com/olverjs
 // ============================================================
 
 // ------------------------------------------------------------
@@ -155,7 +155,7 @@ SetPlayerAttachedObject(playerid, 0, 19572, 1,  0.0530, -0.2199, -0.1700,  0.000
 
 | Dev | GitHub |
 |-----|--------|
-| **@olverjs** | [github.com/olveirajs](https://github.com/olverjscode) |
+| **@olverjs** | [github.com/olverjs](https://github.com/olverjs) |
 | **@saresjs** | [github.com/Saresjs](https://github.com/Saresjs) |
 
 > **LostWay Studios**
@@ -183,11 +183,11 @@ Você NÃO PODE:
 O arquivo .pwn (código-fonte) não é distribuído com este repositório.
 Qualquer uso além do descrito acima requer autorização prévia por escrito.
 
-Para contato: github.com/olverjscode
+Para contato: github.com/olverjs
 ```
 
 ---
 
 <div align="center">
-  <sub>Feito com 💜 por <strong>@olverjs</strong> · LostWay Studios</sub>
+  <sub>Feito com 💜 por <strong>@olverjs</strong> · olverjs</sub>
 </div>
