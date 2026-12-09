@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/SA--MP-0.3.7-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Pawn-ZCMD-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/license-Personal%20Use%20Only-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/by-@olverjs-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/by-@pocoyocvo-purple?style=flat-square" />
 </p>
 
 </div>
@@ -22,15 +22,15 @@
 
 > **Menu principal do editor**
 
-![Menu](https://github.com/olverjs/objtEdit/raw/main/preview/menu.png)
+![Menu](https://github.com/pocoyocvo/objtEdit/raw/main/preview/menu.png)
 
 > **HUD de edição em tempo real**
 
-![HUD](https://github.com/olverjs/objtEdit/raw/main/preview/hud.png)
+![HUD](https://github.com/pocoyocvo/objtEdit/raw/main/preview/hud.png)
 
 > **Menu de escolha do nome do projeto**
 
-![Save](https://github.com/olverjs/objtEdit/raw/main/preview/save.png)
+![Save](https://github.com/pocoyocvo/objtEdit/raw/main/preview/save.png)
 
 ---
 
@@ -134,8 +134,8 @@ Após salvar, o arquivo `scriptfiles/saveObjtEdit.txt` é gerado com o código p
 
 ```pawn
 // ============================================================
-//   ObjtEdit  |  Objeto Editor  -  BY @olverjs
-//   https://github.com/olverjs
+//   ObjtEdit  |  Objeto Editor  -  BY @pocoyocvo
+//   https://github.com/pocoyocvo
 // ============================================================
 
 // ------------------------------------------------------------
@@ -155,7 +155,7 @@ SetPlayerAttachedObject(playerid, 0, 19572, 1,  0.0530, -0.2199, -0.1700,  0.000
 
 | Dev | GitHub |
 |-----|--------|
-| **@olverjs** | [github.com/olverjs](https://github.com/olverjs) |
+| **@pocoyocvo** | [github.com/pocoyocvo](https://github.com/pocoyocvo) |
 | **@saresjs** | [github.com/Saresjs](https://github.com/Saresjs) |
 
 > **LostWay Studios**
@@ -165,7 +165,7 @@ SetPlayerAttachedObject(playerid, 0, 19572, 1,  0.0530, -0.2199, -0.1700,  0.000
 ## 📜 Licença
 
 ```
-Copyright (c) 2026 @olverjs — LostWay Studios
+Copyright (c) 2026 @pocoyocvo — LostWay Studios
 
 Este projeto é disponibilizado SOMENTE PARA USO PESSOAL.
 
@@ -183,11 +183,11 @@ Você NÃO PODE:
 O arquivo .pwn (código-fonte) não é distribuído com este repositório.
 Qualquer uso além do descrito acima requer autorização prévia por escrito.
 
-Para contato: github.com/olverjs
+Para contato: github.com/pocoyocvo
 ```
 
 ---
 
 <div align="center">
-  <sub>Feito com 💜 por <strong>@olverjs</strong> · olverjs</sub>
+  <sub>Feito com 💜 por <strong>@pocoyocvo</strong> · pocoyocvo</sub>
 </div>
