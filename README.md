@@ -158,14 +158,14 @@ SetPlayerAttachedObject(playerid, 0, 19572, 1,  0.0530, -0.2199, -0.1700,  0.000
 | **@pocoyocvo** | [github.com/pocoyocvo](https://github.com/pocoyocvo) |
 | **@saresjs** | [github.com/Saresjs](https://github.com/Saresjs) |
 
-> **LostWay Studios**
+> **BoopLab**
 
 ---
 
 ## 📜 Licença
 
 ```
-Copyright (c) 2026 @pocoyocvo — LostWay Studios
+Copyright (c) 2026 @pocoyocvo — BoopLab
 
 Este projeto é disponibilizado SOMENTE PARA USO PESSOAL.
 
